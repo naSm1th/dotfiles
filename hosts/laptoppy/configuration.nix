@@ -148,6 +148,7 @@
     spotify
     inkscape
     prismlauncher
+    dnsutils
   ];
 
   environment.variables.EDITOR = "nvim";
