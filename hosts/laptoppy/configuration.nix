@@ -150,6 +150,7 @@
     prismlauncher
     dnsutils
     qucs-s
+    gnuradio
   ];
 
   environment.variables.EDITOR = "nvim";
