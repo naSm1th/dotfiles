@@ -149,6 +149,7 @@
     inkscape
     prismlauncher
     dnsutils
+    qucs-s
   ];
 
   environment.variables.EDITOR = "nvim";
